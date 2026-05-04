@@ -1,0 +1,6 @@
+{
+  "name": "DRX Mega-Analyzer PhD",
+  "description": "Scientific XRD data analysis tool featuring Gaussian peak fitting, Scherrer size calculations, and stacked pattern visualization.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
